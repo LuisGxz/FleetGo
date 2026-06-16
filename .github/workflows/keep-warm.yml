@@ -14,4 +14,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Ping /health
-        run: curl -sf --max-time 120 https://fleetgo-api-luisgxz.azurewebsites.net/health
+        run: |
+          for i in 1 2 3; do
+            if curl -sf --max-time 90 https://fleetgo-api-luisgxz.azurewebsites.net/health; then
+              echo "OK on attempt $i"; exit 0
+            fi
+            echo "attempt $i failed, retrying in 20s..."; sleep 20
+          done
+          echo "health still unreachable after 3 attempts"; exit 1
