@@ -1,0 +1,161 @@
+{
+  "configVersion": 1,
+  "timestamp": 1782104356628,
+  "index": "/FleetGo/index.html",
+  "assetGroups": [
+    {
+      "name": "app",
+      "installMode": "prefetch",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/FleetGo/chunk-2NIBOUWM.js",
+        "/FleetGo/chunk-3IJFPNRX.js",
+        "/FleetGo/chunk-3S5HRZXT.js",
+        "/FleetGo/chunk-4RTXEV5N.js",
+        "/FleetGo/chunk-645R4HLE.js",
+        "/FleetGo/chunk-7CXCJR7K.js",
+        "/FleetGo/chunk-BA6EPZ3B.js",
+        "/FleetGo/chunk-BA77AIYS.js",
+        "/FleetGo/chunk-BYGMAGZU.js",
+        "/FleetGo/chunk-CF5VLLTK.js",
+        "/FleetGo/chunk-CFXKT6K6.js",
+        "/FleetGo/chunk-E2PZA7Q2.js",
+        "/FleetGo/chunk-E6VG2G7O.js",
+        "/FleetGo/chunk-EZ5WYR2A.js",
+        "/FleetGo/chunk-FMJR3UOF.js",
+        "/FleetGo/chunk-FSMDCBXX.js",
+        "/FleetGo/chunk-GCEDDORS.js",
+        "/FleetGo/chunk-H46XIOIY.js",
+        "/FleetGo/chunk-I4ZOT4QT.js",
+        "/FleetGo/chunk-I547WOKC.js",
+        "/FleetGo/chunk-IAK46AVZ.js",
+        "/FleetGo/chunk-KUML6KEB.js",
+        "/FleetGo/chunk-KWD7X6DU.js",
+        "/FleetGo/chunk-MFEAYFK4.js",
+        "/FleetGo/chunk-NM6A4EJW.js",
+        "/FleetGo/chunk-NMFL75IO.js",
+        "/FleetGo/chunk-PSHHBLHG.js",
+        "/FleetGo/chunk-PUSZOH6I.js",
+        "/FleetGo/chunk-QZFUOWFN.js",
+        "/FleetGo/chunk-TSRGIXR5.js",
+        "/FleetGo/chunk-TSZK25IT.js",
+        "/FleetGo/chunk-V4EQJH3G.js",
+        "/FleetGo/chunk-WL4VX7GW.js",
+        "/FleetGo/chunk-WMZDHVZG.js",
+        "/FleetGo/chunk-XZ3LTB62.js",
+        "/FleetGo/chunk-YJ5TA4PT.js",
+        "/FleetGo/chunk-YUNOCBLG.js",
+        "/FleetGo/chunk-ZELKMXQW.js",
+        "/FleetGo/favicon.ico",
+        "/FleetGo/index.html",
+        "/FleetGo/main-L6I7FXU4.js",
+        "/FleetGo/manifest.webmanifest",
+        "/FleetGo/polyfills-TDCRLYKL.js",
+        "/FleetGo/styles-HZ6ZA6SU.css"
+      ],
+      "patterns": []
+    },
+    {
+      "name": "assets",
+      "installMode": "lazy",
+      "updateMode": "prefetch",
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "urls": [
+        "/FleetGo/assets/icon/favicon.png",
+        "/FleetGo/assets/icon/icon-192.png",
+        "/FleetGo/assets/icon/icon-512.png",
+        "/FleetGo/assets/shapes.svg"
+      ],
+      "patterns": []
+    }
+  ],
+  "dataGroups": [
+    {
+      "name": "map-tiles",
+      "patterns": [
+        "https:\\/\\/[^/]*\\.basemaps\\.cartocdn\\.com\\/.*"
+      ],
+      "strategy": "performance",
+      "maxSize": 200,
+      "maxAge": 604800000,
+      "cacheQueryOptions": {
+        "ignoreVary": true
+      },
+      "version": 1
+    }
+  ],
+  "hashTable": {
+    "/FleetGo/assets/icon/favicon.png": "7798b8e0eb61d7375c245af78bbf5c916932bf13",
+    "/FleetGo/assets/icon/icon-192.png": "8b7bdf6d0299f52c3e9cfd9b1d777dc24e527e0e",
+    "/FleetGo/assets/icon/icon-512.png": "877054c0391b3be88ce7458e30ae8af804c3ba68",
+    "/FleetGo/assets/shapes.svg": "5413e95adabcb2cb639970051f55e0ddb64ace53",
+    "/FleetGo/chunk-2NIBOUWM.js": "f16eb48e9f2ef011e2b4266be3596d112cabd53d",
+    "/FleetGo/chunk-3IJFPNRX.js": "4ea92ecc277c9b52afdeb39f0222e9807ac9cf60",
+    "/FleetGo/chunk-3S5HRZXT.js": "31e68fe5214ddb9f1d4afdad11480c0c52da4246",
+    "/FleetGo/chunk-4RTXEV5N.js": "8e3710a8bc984553e417006bf1d23674788b01b4",
+    "/FleetGo/chunk-645R4HLE.js": "2188ced72ff6f42095d8dd201516df46e3b165b7",
+    "/FleetGo/chunk-7CXCJR7K.js": "5904f2fbf4048fd2178e192138db31e8997eabbf",
+    "/FleetGo/chunk-BA6EPZ3B.js": "819b3b71a24c3fc60de7895fb1d62f163126328b",
+    "/FleetGo/chunk-BA77AIYS.js": "7e1fe525270e8a653b32b938b123fe16be769ee9",
+    "/FleetGo/chunk-BYGMAGZU.js": "81305d51a3ce4b5dcbaf3b13f53ac8758f73eb29",
+    "/FleetGo/chunk-CF5VLLTK.js": "a91e3eebcbacc1467593062bfdd7c2e42d4aa224",
+    "/FleetGo/chunk-CFXKT6K6.js": "912f18fe8e62479c06a884061e71a0571c960be2",
+    "/FleetGo/chunk-E2PZA7Q2.js": "2fa8c33435c7281f1ca26bfcc1519a5ab001e38c",
+    "/FleetGo/chunk-E6VG2G7O.js": "95c264fdcfcdbd7af59813af71cfda10b53cdee7",
+    "/FleetGo/chunk-EZ5WYR2A.js": "b1fb5c2998b2abd25a56a9e8ebc9c3b8b4b0de55",
+    "/FleetGo/chunk-FMJR3UOF.js": "4cacd270ece86fa5c86430f4c93289f68a0c9f31",
+    "/FleetGo/chunk-FSMDCBXX.js": "f0cb6817f896ad18bbfac746736611f217d03011",
+    "/FleetGo/chunk-GCEDDORS.js": "c16732d99a56047b6d7ad413e917991f1cfecab3",
+    "/FleetGo/chunk-H46XIOIY.js": "d0f1ce1d757c94d9a2afbe7a0e6212a1d34ad675",
+    "/FleetGo/chunk-I4ZOT4QT.js": "0add5099e7af3c2697531de61c9b3e4af87bc0de",
+    "/FleetGo/chunk-I547WOKC.js": "92261aefdb83402ebba27fbaefdf4427960a73b5",
+    "/FleetGo/chunk-IAK46AVZ.js": "a2a4cbdc65a62b9d0654ffd5c565e8fefa4e68f1",
+    "/FleetGo/chunk-KUML6KEB.js": "740412b9d16e3f77ad472e993b5857ffb5e4648d",
+    "/FleetGo/chunk-KWD7X6DU.js": "e9fcfc679c725eb62f46720ac144b50c82fa3d96",
+    "/FleetGo/chunk-MFEAYFK4.js": "a6f594ef63030296c7388f08adf04ed0d134851c",
+    "/FleetGo/chunk-NM6A4EJW.js": "a0ec4fc9d3ce5bb05230132fcce6c3cdc07ef1dd",
+    "/FleetGo/chunk-NMFL75IO.js": "474d4da78c6df98c5979a2dab41ed174f171cc39",
+    "/FleetGo/chunk-PSHHBLHG.js": "65985805d81b0617bc41523454b1545f3f5327e0",
+    "/FleetGo/chunk-PUSZOH6I.js": "f6fd295e358bdd5c92ac4ab556889014eca6524d",
+    "/FleetGo/chunk-QZFUOWFN.js": "5231bbb81a4e3d5905714a785252b85b897ff048",
+    "/FleetGo/chunk-TSRGIXR5.js": "6bdaee675b02d564efa037f5fec4c087e47f921d",
+    "/FleetGo/chunk-TSZK25IT.js": "1ea4b4566d1cda967b4cab00b9b3d2af29f41780",
+    "/FleetGo/chunk-V4EQJH3G.js": "ea75197035bfdc5148e901154dd552fdb8a7db3c",
+    "/FleetGo/chunk-WL4VX7GW.js": "d0f5d6efbb88f0ef3fde52b3314283b331cea622",
+    "/FleetGo/chunk-WMZDHVZG.js": "aebe728d3406ef3c8e3730168467bd0c251275d1",
+    "/FleetGo/chunk-XZ3LTB62.js": "5bb49f351a034f618f878be85e1a36bb2a18ac96",
+    "/FleetGo/chunk-YJ5TA4PT.js": "3588f144b673886efc030c76678ca4feee860e22",
+    "/FleetGo/chunk-YUNOCBLG.js": "e2d1b2b8fe6ae2d6a5f5b8ae3d404a0300831fb4",
+    "/FleetGo/chunk-ZELKMXQW.js": "1be5c32a69da8260c0916b9aad6b6c18c96d8885",
+    "/FleetGo/favicon.ico": "8b7bdf6d0299f52c3e9cfd9b1d777dc24e527e0e",
+    "/FleetGo/index.html": "0dd08464a805c51d9d978ab24ee2dfd0cb49ac3d",
+    "/FleetGo/main-L6I7FXU4.js": "4b4cc01a1e8609af92057a631ccd7c73914f5007",
+    "/FleetGo/manifest.webmanifest": "d1c60eaa09da3d36ada3017fc106f54c105e0ddf",
+    "/FleetGo/polyfills-TDCRLYKL.js": "454f6db4230cc7ab61b24fe465dcc92bf041737d",
+    "/FleetGo/styles-HZ6ZA6SU.css": "48c4ea524238b66758fd59efaa154f13db6aa72c"
+  },
+  "navigationUrls": [
+    {
+      "positive": true,
+      "regex": "^\\/.*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*\\.[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*$"
+    },
+    {
+      "positive": false,
+      "regex": "^\\/(?:.+\\/)?[^/]*__[^/]*\\/.*$"
+    }
+  ],
+  "navigationRequestStrategy": "freshness"
+}
