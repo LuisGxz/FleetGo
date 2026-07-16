@@ -33,25 +33,6 @@ public class AuthController(AuthService auth) : ControllerBase
 }
 
 [ApiController]
-[Route("api/v1/warmup")]
-public class WarmupController(IAppDbContext db) : ControllerBase
-{
-    /// <summary>
-    /// Public readiness poke, called when the login page loads. Touches the DB so the
-    /// serverless tier starts resuming while the visitor reads and types — shrinking the
-    /// cold-start wait at submit time. Only a real visitor triggers this, so an idle demo
-    /// still lets the DB auto-pause and preserve its quota.
-    /// </summary>
-    [HttpGet]
-    [AllowAnonymous]
-    public async Task<IActionResult> Get(CancellationToken ct)
-    {
-        var ready = await db.Users.AnyAsync(ct);
-        return Ok(new { ready });
-    }
-}
-
-[ApiController]
 [Route("api/v1/me")]
 [Authorize]
 public class MeController(ActorResolver actorResolver) : ControllerBase

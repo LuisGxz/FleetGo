@@ -1,4 +1,4 @@
-import { Component, OnInit, inject, signal } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
 import { FormsModule } from '@angular/forms';
 import { Router, RouterLink } from '@angular/router';
 import { IonButton, IonContent, IonIcon, IonInput, IonSpinner } from '@ionic/angular/standalone';
@@ -6,7 +6,6 @@ import { addIcons } from 'ionicons';
 import { busOutline, mapOutline } from 'ionicons/icons';
 import { apiErrorMessages } from '../../core/api-error';
 import { AuthService } from '../../core/auth.service';
-import { API_URL } from '../../core/config';
 import { LanguageService } from '../../core/language.service';
 import { UserDto } from '../../core/models';
 import { LangPillComponent } from '../../shared/lang-pill.component';
@@ -17,7 +16,7 @@ import { LangPillComponent } from '../../shared/lang-pill.component';
   styleUrl: './login.page.scss',
   imports: [FormsModule, RouterLink, IonContent, IonInput, IonButton, IonIcon, IonSpinner, LangPillComponent],
 })
-export class LoginPage implements OnInit {
+export class LoginPage {
   private readonly auth = inject(AuthService);
   private readonly router = inject(Router);
   readonly lang = inject(LanguageService);
@@ -30,13 +29,6 @@ export class LoginPage implements OnInit {
 
   constructor() {
     addIcons({ busOutline, mapOutline });
-  }
-
-  ngOnInit(): void {
-    // Pre-warm the free-tier stack while the visitor reads the page and types: /warmup
-    // wakes BOTH the App Service container and the auto-paused serverless DB, so by submit
-    // time the cold start is usually already over. Fire-and-forget.
-    fetch(`${API_URL}/warmup`, { mode: 'no-cors' }).catch(() => undefined);
   }
 
   fill(email: string): void {
