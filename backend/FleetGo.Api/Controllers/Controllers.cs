@@ -39,8 +39,8 @@ public class WarmupController(IAppDbContext db) : ControllerBase
     /// <summary>
     /// Public readiness poke, called when the login page loads. Touches the DB so the
     /// serverless tier starts resuming while the visitor reads and types — shrinking the
-    /// cold-start wait at submit time. Deliberately NOT used by the keep-warm cron (that
-    /// hits /health only), so the DB is still free to auto-pause and preserve its quota.
+    /// cold-start wait at submit time. Only a real visitor triggers this, so an idle demo
+    /// still lets the DB auto-pause and preserve its quota.
     /// </summary>
     [HttpGet]
     [AllowAnonymous]
